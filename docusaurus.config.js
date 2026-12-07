@@ -6,7 +6,11 @@ module.exports = {
   url: 'https://jsonforms.io',
   baseUrl: '/',
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
+  },
   favicon: 'img/favicon.ico',
   organizationName: 'eclipsesource',
   projectName: 'jsonforms',
