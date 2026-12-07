@@ -219,11 +219,11 @@ export const checkBoxWithPriceControl = (props: ControlProps) => {
   const label = `${props.label} (${schema.price})`;
   return (
     <Grid container>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <MaterialBooleanControl {...props} label={label} />
       </Grid>
       {schema.price > 50 && (
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Typography>Shipping is free!</Typography>
         </Grid>
       )}
@@ -256,11 +256,11 @@ export const checkBoxWithPriceControl = (props: ControlProps) => {
   const label = `${props.label} (${schema.price})`;
   return (
     <Grid container>
-      <Grid item xs={12}>
+      <Grid size={12}>
         <MaterialBooleanControl {...props} label={label} />
       </Grid>
       {schema.price > 50 && (
-        <Grid item xs={12}>
+        <Grid size={12}>
           <Typography>Shipping is free!</Typography>
         </Grid>
       )}
